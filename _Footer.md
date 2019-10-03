@@ -1,0 +1,1 @@
+© [GhorApp](http://www.ghorapp.com) 2019 Developes by [BeeLab LLC.](https://g.page/BeeLab)
